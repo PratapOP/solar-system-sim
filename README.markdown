@@ -85,10 +85,6 @@ Edit constants in `main.py`:
 
 ![Solar System Simulation](SolarSystemSimulator.gif)  
 
-## License
-
-MIT License. See `LICENSE` for details.
-
 ## Credits
 
 - Astronomical data from NASA planetary fact sheets
