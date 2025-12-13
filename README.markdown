@@ -83,8 +83,7 @@ Edit constants in `main.py`:
 
 ## Demo
 
-![Solar System Simulation](demo.gif)  
-*(Add your own GIF recording here after running!)*
+![Solar System Simulation](SolarSystemSimulator.gif)  
 
 ## License
 
